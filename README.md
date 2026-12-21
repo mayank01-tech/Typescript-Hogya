@@ -1,1 +1,1 @@
-# Typescript-Seekhliya
+# Typescript-practices
