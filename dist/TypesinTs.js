@@ -9,4 +9,4 @@ function greet(person) {
 }
 let name = "Mayank";
 console.log(greet(name));
-//# sourceMappingURL=TypesinTs.js.map
+//# sourceMappingURL=TypesinTS.js.map

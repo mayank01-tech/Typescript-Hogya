@@ -1,2 +1,2 @@
 export {};
-//# sourceMappingURL=TypesinTs.d.ts.map
+//# sourceMappingURL=TypesinTS.d.ts.map
