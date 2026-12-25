@@ -1,1 +1,1 @@
-# Typescript-practices
+# Typescript-Hogya
