@@ -48,7 +48,7 @@ let stu2:details={
   istudent:false
 }
 
-function printStu(details:Student){
+function printStu(details:Student):object{
    return {
    name: details.name,
    class:details.class,

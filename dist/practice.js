@@ -17,22 +17,21 @@ function calculateaverage(student) {
 let result = calculateaverage(student);
 console.log(result);
 function getresult(result) {
-    return new Promise((res, rej) => {
+    return new Promise((resolve, reject) => {
         setTimeout(() => {
             if (result >= 40) {
-                res("pass");
+                resolve("pass");
             }
             else {
-                rej("fail");
+                reject("fail");
             }
         }, 2000);
     });
 }
-let gettingresult = getresult(result);
-gettingresult.then((res) => {
-    console.log(res);
-}).catch((rej) => {
-    console.log(rej);
+getresult(result).then((resolve) => {
+    console.log(resolve);
+}).catch((reject) => {
+    console.log(reject);
 }).finally(() => {
     console.log("calculation done");
 });

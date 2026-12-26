@@ -35,8 +35,7 @@ function getresult(result:number):Promise<string>{
     })
 }
 
-let gettingresult = getresult(result);
-gettingresult.then((resolve)=>{
+getresult(result).then((resolve)=>{
     console.log(resolve);
 }).catch((reject)=>{
     console.log(reject);
