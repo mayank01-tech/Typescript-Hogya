@@ -20,4 +20,10 @@ var series;
     series[series["THIRD"] = 3] = "THIRD";
 })(series || (series = {}));
 console.log(series.THIRD);
+//heterogenous enum refers to those enums which have more than one data type  //
+var hetero;
+(function (hetero) {
+    hetero[hetero["PENDING"] = 1] = "PENDING";
+    hetero["NAME"] = "mayank";
+})(hetero || (hetero = {}));
 //# sourceMappingURL=enum.js.map
