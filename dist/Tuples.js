@@ -5,5 +5,9 @@ Object.defineProperty(exports, "__esModule", { value: true });
 let chaituple = ["masala", 20];
 //tuples with name 
 let post = ["mayank", 20];
-console.log(chaituple);
+//readonly tuples these can only be readed //
+let yelo = ["i am well", 20];
+// yelo.push("")if i try to push new value in it will give an error as tuple is only readonly
+// notes the positions are fixed no changes to position in indexes of tuple 
+// means if string in tuple is annotated first then the data tuple should have string in the first
 //# sourceMappingURL=Tuples.js.map
