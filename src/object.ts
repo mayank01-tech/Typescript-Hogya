@@ -79,3 +79,14 @@ to remove or hide any property from the structure */
 let masalanhibtaunga = (wish:Omit<Chai,"secretmasala">)=>{
 console.log(wish.name)// no suggestion for secret masala bcz its hided using Omit utlity type//
 }
+
+// extend  is just like intersection which helps us to merge two different structures with eaxh other
+
+// for example
+
+interface note extends notebook{
+    price:number;
+}
+function booki(book:note){
+    console.log(book.price);
+}
