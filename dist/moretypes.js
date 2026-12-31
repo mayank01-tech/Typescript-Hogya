@@ -18,8 +18,7 @@ function checkRole(role) {
     if (role === "user") {
         return console.log(`welcome ${role}`);
     }
-    else
-        role;
+    role;
 }
 checkRole("admin");
 //# sourceMappingURL=moretypes.js.map

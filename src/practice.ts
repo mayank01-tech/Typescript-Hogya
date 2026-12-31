@@ -1,7 +1,7 @@
 //  this file contains practicing ts interface with promises object and array methods
 interface details{
-    name:string,
-    age:number,
+    name:string;
+    age:number;
     marks:number[]
 }
 const student:details = {

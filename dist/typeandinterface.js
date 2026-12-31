@@ -30,4 +30,7 @@ let getdetail = printStu(stu1);
 let getdetail2 = printStu(stu2);
 console.log(getdetail);
 console.log(getdetail2);
+function carDekho(car) {
+    console.log(car.mechanism); // if you try to change value you will  see that it have both properties or keys from car and control
+}
 //# sourceMappingURL=typeandinterface.js.map

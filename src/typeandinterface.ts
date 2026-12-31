@@ -4,9 +4,9 @@
 // if want to make hard coded types we have to give a key to the types //
 //for example size : "large" | "small",
 interface Student{
-  name:string,
-  class:string,
-  age:number,
+  name:string;
+  class:string;
+  age:number;
   istudent:boolean
 }
 /*  adding new field to data type created using 
@@ -16,18 +16,18 @@ marks:number
 }:-no error will occur and new field  will  get added to student 
 new Student
 interface Student{
-  name:string,
-  class:string,
-  age:number,
-  istudent:boolean,
+  name:string;
+  class:string;
+  age:number;
+  istudent:boolean;
   marks:number
 }
   */
 //type cannot be further modified after creation //
 type details={
-    name:string,
-  class:string,
-  age:number,
+    name:string;
+  class:string;
+  age:number;
   istudent:boolean
 }
 /*  adding new field to data type created using 
@@ -68,7 +68,7 @@ console.log(getdetail2);
 add two or more interface or type together */
 interface car{
   type:"Sedan"|"Suv"|"Luxury";
-  mechanism : "diesel"|"petrol";
+  mechanism : "diesel"|"petrol"
 } 
 interface control{
     control:"automatic"|"manual";
