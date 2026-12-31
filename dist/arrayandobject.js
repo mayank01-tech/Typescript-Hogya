@@ -3,8 +3,13 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // annotating type of array
 let dekhonum = [1, 2, 3, 4, 35, 232];
 console.log(dekhonum);
+//second method to  annotate array //
 let dekhostring = ["mayank", "nandini", "pooja", "amit", "Santosh", "yogesh", "neetu", "sushant"];
 console.log(dekhostring);
+// readonly array this array can be declared but could'nt be modified using array manipulation//
+let name = ["mayank"];
+// multidimensional array means having array inside an array //
+let rating = [[1, 2, 3], [2, 3, 4]];
 //annotating type of object
 function Person(person) {
     return `The name of person is ${person.name} and age of person is ${person.age}`;

@@ -1,8 +1,15 @@
 // annotating type of array
 let dekhonum:number[]=[1,2,3,4,35,232];
 console.log(dekhonum);
-let dekhostring:string[]=["mayank","nandini","pooja","amit","Santosh","yogesh","neetu","sushant"];
+//second method to  annotate array //
+let dekhostring:Array<string>=["mayank","nandini","pooja","amit","Santosh","yogesh","neetu","sushant"];
 console.log(dekhostring);
+
+// readonly array this array can be declared but could'nt be modified using array manipulation//
+let name:readonly string[]=["mayank"]
+
+// multidimensional array means having array inside an array //
+let rating:number[][]=[[1,2,3],[2,3,4]]
 
 //annotating type of object
 function Person(person:{name:string;age:number}):string{
